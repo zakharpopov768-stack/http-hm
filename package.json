@@ -1,0 +1,20 @@
+{
+  "name": "05-http",
+  "version": "1.0.0",
+  "description": "node.js http server",
+  "scripts": {
+    "dev": "node http-text.js",
+    "dev-text": "nodemon http-text.js"
+  },
+  "keywords": [],
+  "author": "Zakhar",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "cross-env": "^10.1.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2",
+    "nodemon": "^3.1.14"
+  }
+}
